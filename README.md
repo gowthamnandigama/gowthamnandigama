@@ -9,6 +9,7 @@
 **Full-Stack AI & Product Engineer** crafting privacy-first, accessible consumer AI platforms across web, voice, and real-time mobile PWAs.
 
 [![GitHub](https://img.shields.io/badge/GitHub-@gowthamnandigama-181717?style=for-the-badge&logo=github)](https://github.com/gowthamnandigama)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gowtham_Nandigama-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/gowtham-nandigama-41513622b)
 [![Launch NutriAI](https://img.shields.io/badge/Live_App-NutriAI-166534?style=for-the-badge)](https://nutriai-ai-nutrition-wellness-platform.ai.studio/)
 [![Instant Demo](https://img.shields.io/badge/1--Click_Demo-Try_Without_Sign--In-0071E3?style=for-the-badge)](https://nutriai-ai-nutrition-wellness-platform.ai.studio/?autostart=1)
 
