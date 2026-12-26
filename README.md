@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://nutriai-ai-nutrition-wellness-platform.ai.studio/">
-    <img src="./assets/nutriai-banner.svg" alt="NutriAI — AI Nutrition & Wellness Platform" width="100%" />
+    <img src="./assets/nutriai-banner.svg?v=2" alt="NutriAI — AI Nutrition & Wellness Platform" width="100%" />
   </a>
 </p>
 
